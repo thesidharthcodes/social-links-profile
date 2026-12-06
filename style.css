@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --linkbackground: hsl(0, 0%, 20%);
+    --cardbackground: hsl(0, 0%, 12%);
+    --bacground: hsl(0, 0%, 8%);
+    
+}
+@font-face {
+    font-family: Inter;
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+body {
+    max-width: 1440px;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    font-family: Inter;
+    background: var(--bacground);
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.card {
+    width: 100%;
+    max-width: 384px;
+    padding: 40px;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    background: var(--cardbackground);
+}
+
+img {
+    border: none;
+    border-radius: 50%;
+    height: 88px;
+    width: 88px;
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--White);
+    padding: 32px 0 0 0;
+}
+
+.location {
+    color: var(--Green);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 0 0 32px 0;
+}
+
+p {
+    color: var(--White);
+    font-size: 14px;
+    padding: 0 0 32px 0;
+}
+
+.card-links {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 100%;
+    gap: 16px;
+    
+}
+
+.card-links a {
+    color: var(--White);
+    text-decoration: none;
+    border: none;
+    padding: 16px;
+    text-align: center;
+    border-radius: 10px;
+    background: var(--linkbackground);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.card-links a:hover,
+.card-links a:focus {
+    background: var(--Green);
+    transform: translateY(-2px);
+    color: var(--bacground);
+    outline: none;
+}
+
+.attribution{
+    color: var(--White);
+    text-align: center;
+    font-size: 14px;
+}
+
+.attribution a {
+    color: var(--White);
+    text-decoration: none;
+}
